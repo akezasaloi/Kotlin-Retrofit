@@ -45,7 +45,7 @@ class PostsActivity : AppCompatActivity() {
                 if(response.isSuccessful){
 //                obtain and display posts
                     val posts=response.body()!!
-                    val postsAdapter= PostRVAdapter(posts)
+                    val postsAdapter= PostsRvAdapter(baseContext,posts)
                     rvPosts.adapter=postsAdapter
                 }else{
                     Toast.makeText(baseContext, response.errorBody()?.string(), Toast.LENGTH_LONG).show()
